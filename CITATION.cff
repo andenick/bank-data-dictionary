@@ -5,19 +5,14 @@ type: dataset
 authors:
   - family-names: Anderson
     given-names: Nicholas
-    email: <maintainer>@gmail.com
-    affiliation: "The New School for Social Research"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"  # Nick to fill
+    website: "https://www.nickanderson.us/"
 repository-code: "https://github.com/andenick/bank-data-dictionary"
 abstract: >-
-  A detailed open catalogue of U.S. bank regulatory data: every major information
-  collection and its subschedules, the MDRM code system, the FFIEC NIC
-  institutional-structure data, the identifier crosswalk, cross-form mappings, and
-  reconciliation formulas. v10.0 documents all 22 FR Y-9C schedules plus Call
-  Report line items across 42 collections, ships a Relationship Registry of 7,539
-  relationships, and enforces 100% MDRM/UBPR token validity (11,126/11,126,
-  CI-enforced), empirically validated against 208 million FR Y-9C rows and 1.9
-  billion Call Report rows.
+  An open catalogue of U.S. bank regulatory data: the major information
+  collections and their subschedules, the MDRM code system, the FFIEC NIC
+  institutional-structure data, the identifier crosswalk, cross-form mappings
+  and reconciliation formulas, published as CSV and JSON alongside a written
+  guide to each form.
 keywords:
   - banking
   - regulatory-data
@@ -25,6 +20,6 @@ keywords:
   - ffiec
   - call-report
   - fr-y-9c
-version: "10.0"
-date-released: "2026-06-11"
+version: "10.1"
+date-released: "2026-10-04"
 license: MIT
