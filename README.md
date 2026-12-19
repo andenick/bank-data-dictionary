@@ -107,6 +107,20 @@ No installation required — all data is in CSV, JSON, and Markdown files ready 
 
 ---
 
+## Setup
+
+Everything below runs from the folder you cloned. The catalogue itself needs no setup: the CSV, JSON and
+Markdown files are read in place.
+
+1. Install the optional documentation-site dependencies: `pip install -r requirements-docs.txt`.
+2. Copy `.env.example` to `.env` (only `OUTPUT_ROOT` is listed, and it is optional).
+3. Check the setup: `python scripts/check_setup.py` prints `OK` or `MISSING <name>: <how to fix>` per item.
+4. First run: `python scripts/validate_reconciliation.py --help`.
+
+All locations are resolved in one module, `paths.py` (command-line option, environment variable, `.env`, then a default inside the repository).
+
+---
+
 ## Quick Start
 
 ### For Analysts

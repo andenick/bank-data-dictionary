@@ -1,0 +1,78 @@
+# Recorded exemptions (Portable Paths Standard). Each entry covers a public name in this repository.
+
+[[allow]]
+path = "CITATION.cff"
+pattern = "Anderson|Nicholas|nickanderson"
+reason = "Author name and personal-site link in citation metadata; allowed by the ratified author identity policy"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "LICENSE"
+pattern = "Anderson|Nicholas"
+reason = "Copyright holder is the author's real name; allowed by the ratified author identity policy"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "README.md"
+pattern = "Anderson|Nicholas|nickanderson|[F]reeNIC"
+reason = "Author name in the citation block, and the public companion data-access project named and linked"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/MASTER_REGULATORY_GUIDE.md"
+pattern = "Anderson"
+reason = "Author name in the document version-history table; allowed by the ratified author identity policy"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/TRADING_ACTIVITIES_GUIDE.md"
+pattern = "Anderson|[V]olcker"
+reason = "Author name in the version-history table (identity policy), and the named bank rule, an ordinary bank-regulation subject"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/FR_Y14_CAPITAL_ASSESSMENT_GUIDE.md"
+pattern = "[V]olcker"
+reason = "named bank rule is ordinary bank-regulation subject matter"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/HC_D_TRADING_GUIDE.md"
+pattern = "[V]olcker"
+reason = "named bank rule is ordinary bank-regulation subject matter"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "csv/Y14_SCHEDULE_MAP.csv"
+pattern = "[v]olcker"
+reason = "Column header naming the named bank rule relevance of each schedule; ordinary subject term (header is part of the data, so the file is exempted rather than edited)"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "csv/VALIDATION_TEST_CASES.csv"
+pattern = "[F]reeNIC"
+reason = "Names the public companion data-access project (a data file, exempted rather than edited)"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "docs/*.md"
+pattern = "[F]reeNIC"
+reason = "Documentation pages name and link the public companion data-access project (same reason in every doc page)"
+owner = "repository-maintainer"
+review_by = 2027-06-30
+
+[[allow]]
+path = "scripts/validate_reconciliation.py"
+pattern = "[F]reeNIC"
+reason = "Comment credits the public companion project for the tolerance rule"
+owner = "repository-maintainer"
+review_by = 2027-06-30
